@@ -1,0 +1,6 @@
+order_id,merchant_raw,addr_raw,zip,category_raw,gross_usd,status
+P1,Joe's Pizza #2,"120 Main St., Chicago",60601,pizza,420.0,PAID
+P2,Joes Pizza#02 ,120 Main Street Chicago,60601,PIZZA_SLICE,420.0,PAID
+P3,Seoul Taco Co.,45 W Randolph,60601,tacos/mexican,615.5,REFUNDED
+P4,Golden Dragon Wok,888 Wentworth Ave,60616,chinese,980.0,PAID
+P5,Mystery Kitchen??,,60607,misc_promo,55.0,PAID
